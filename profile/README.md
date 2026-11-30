@@ -1,6 +1,6 @@
 # Welcome to Nitrite Database
 
-Nitrite is an embedded NoSQL document database: one file, no server.
+Nitrite is an embedded NoSQL document database: no server to run, it lives inside your app.
 
 **NO**sql **O**bject (**NO<sub>2</sub>** a.k.a Nitrite) is a serverless, embedded, and self-contained NoSQL database. It is an open-source project that provides a simple API for persistent data storage. Nitrite database is designed to be lightweight, fast, and easy to use. Currently, it is available in Java, Kotlin, Rust and Flutter.
 
